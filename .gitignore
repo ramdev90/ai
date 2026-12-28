@@ -1,0 +1,20 @@
+# .NET 8 build outputs & local SQLite DB
+**/bin/
+**/obj/
+*.db
+*.db-shm
+*.db-wal
+*.user
+*.suo
+
+# Angular / Node
+**/node_modules/
+**/dist/
+**/.angular/
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

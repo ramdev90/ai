@@ -1,0 +1,6 @@
+@VasyErp.Api_HostAddress = http://localhost:5177
+
+GET {{VasyErp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
